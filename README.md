@@ -1,8 +1,19 @@
 # AgyStatus
 
+[![macOS 14+](https://img.shields.io/badge/macOS-14%2B-000000?logo=apple&logoColor=white)](https://www.apple.com/macos/)
+[![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)](https://swift.org)
+[![Antigravity CLI](https://img.shields.io/badge/Antigravity-agy-4285F4?logo=google&logoColor=white)](https://antigravity.google)
+[![iTerm2](https://img.shields.io/badge/Terminal-iTerm2-000000?logo=iterm2&logoColor=34D058)](https://iterm2.com)
+[![100% Local](https://img.shields.io/badge/Privacy-100%25_Local-2EA44F)](#security--privacy)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **An always-on, ultra-lightweight macOS floating HUD and menu bar monitor for [Antigravity CLI (`agy`)](https://antigravity.google) sessions.**
 
 Never come back 10 minutes late to an `agy` session that finished its turn or paused on a permission prompt. `AgyStatus` floats unobtrusively above all your macOS windows and Spaces without stealing focus, turns **RED** the moment a session needs your input or approval, turns **GREEN** when a turn finishes, and jumps straight to the exact **iTerm2** tab and split pane on click.
+
+<p align="center">
+  <img src="assets/preview.png" alt="AgyStatus floating HUD and menu bar preview showing approval-waiting (red), done (green), and running (blue) Antigravity sessions" width="680" />
+</p>
 
 ---
 
